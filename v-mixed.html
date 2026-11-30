@@ -600,6 +600,22 @@ footer p{margin:0}
   .m-let__strip img{height:300px}
 }
 
+/* v12: правки */
+.m-svc__box{min-height:0;height:auto}
+.m-svc__list-col{grid-column:1}
+.m-svc__img{top:0;bottom:auto;height:clamp(520px,40vw,640px)}
+@media (min-width:1101px){
+  .m-svc__box{min-height:clamp(520px,40vw,640px)}
+  .m-svc__d{display:block;height:0;overflow:hidden;padding-bottom:0;visibility:hidden;transition:none}
+  .m-svc__i.is-on .m-svc__d{height:clamp(300px,22vw,330px);visibility:visible}
+}
+@media (max-width:1100px){.m-svc__img{height:auto}}
+.m-let__grid{grid-template-columns:minmax(340px,1fr) minmax(0,2.1fr)}
+.m-let__side{min-width:0}
+.m-let .m-h2{font-size:clamp(32px,2.8vw,48px);max-width:none;overflow-wrap:break-word}
+.m-let__strip{min-width:0}
+@media (max-width:1100px){.m-let__grid{grid-template-columns:1fr}}
+
 /* ====== вариант цвета: общие правки читаемости ====== */
 :root{--c-mute:#3D4B44;--orange-deep:#9A3D12;--c-line:rgba(18,32,26,.18)}
 .sh p{font-size:18px}
@@ -762,25 +778,14 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
     <div><p class="m-lbl">Проекты</p><h2 class="m-h2">Объекты, которые уже работают</h2></div>
     <p class="m-head__p">Молочные комбинаты, бумажная фабрика, предприятия «Сария» в Беларуси и Татарстане, бизнес-центр в Бресте.</p>
   </header>
-</div>
-  <article class="m-case rv">
-    <figure class="m-case__img"><img src="img/dobrush.jpg" alt="Локальные очистные сооружения Добрушской бумажной фабрики" loading="lazy"></figure>
-    <div class="m-case__body">
-      <p class="m-case__n">01 / 05</p>
-      <h3 class="m-case__h">Добрушская бумажная фабрика «Герой труда»</h3>
-      <p class="m-case__dir">Очистка стоков / Гомельская обл.</p>
-      <p class="m-case__p">Водоподготовка и локальные очистные сооружения фабрики: анаэробный реактор высотой 28 м, сбор биогаза, обезвоживание ила до 23 т/сут.</p>
-      <dl class="m-case__dl">
-        <div><dt>15 500 м³/сут</dt><dd>производительность ЛОС</dd></div>
-        <div><dt>18 000 м³/сут</dt><dd>подготовка технологической воды</dd></div>
-        <div><dt>Ø 13,5 × 28 м</dt><dd>анаэробный реактор на 4000 м³</dd></div>
-        <div><dt>до 17 700 м³/сут</dt><dd>биогаза идёт на нужды фабрики</dd></div>
-        <div><dt>до 50 мгО₂/л</dt><dd>ХПК очищенной воды на выходе</dd></div>
-      </dl>
-    </div>
-  </article>
-<div class="wrap">
   <ol class="m-idx">
+    <li class="rv">
+      <span class="m-idx__n">01</span>
+      <img class="m-idx__img" src="img/dobrush.jpg" alt="Локальные очистные сооружения Добрушской бумажной фабрики" loading="lazy">
+      <div class="m-idx__name"><h3>Добрушская бумажная фабрика «Герой труда»</h3><p>Очистка стоков / Гомельская обл.</p></div>
+      <p class="m-idx__big">15 500 м³/сут</p>
+      <p class="m-idx__txt">производительность ЛОС. Подготовка технологической воды 18 000 м³/сут, анаэробный реактор Ø 13,5 × 28 м на 4000 м³, ХПК очищенной воды на выходе до 50 мгО₂/л</p>
+    </li>
     <li class="rv">
       <span class="m-idx__n">02</span>
       <img class="m-idx__img" src="img/sariya-volga.jpg" alt="Монтаж перекрытия из стеклопластика краном" loading="lazy">
@@ -855,11 +860,11 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
   <p class="m-out__note rv">Ещё по стокам: технологические решения для строительства и реконструкции очистных сооружений, отбор проб и анализы сточных вод.</p>
 </div></section>
 
-<section class="m m--cream m-let" id="letters"><div class="wrap">
+<section class="m m--white m-let" id="letters"><div class="wrap">
   <div class="m-let__grid">
     <div class="m-let__side rv">
       <p class="m-lbl">Отзывы</p>
-      <h2 class="m-h2">Благодарственные письма заказчиков</h2>
+      <h2 class="m-h2">Отзывы заказчиков</h2>
       <p class="m-let__p">Письма от предприятий, для которых мы строили и запускали объекты. Оригиналы откроются по клику.</p>
       <dl class="m-let__certs">
         <div><dt>Аттестат Минстройархитектуры РБ</dt><dd>строительно-монтажные и специальные работы: сети и системы отопления, вентиляции, кондиционирования, сантехработы</dd></div>
@@ -881,43 +886,43 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
   </div>
 </div></section>
 
-<section class="m m--white m-flow" id="lead"><div class="wrap">
-  <header class="m-head m-head--split rv">
-    <div><p class="m-lbl">Как начинаем работу</p><h2 class="m-h2">От задачи до запуска в&nbsp;пять шагов</h2></div>
-    <p class="m-head__p">Своё проектное подразделение, оборудование для первичного анализа сточных вод и собственное производство перекрытий в Бресте.</p>
-  </header>
-  <ol class="m-fl">
-    <li class="rv">
-      <span class="m-fl__n">01</span>
-      <h3>Присылаете задачу</h3>
-      <p>Состав стоков, расход, требования к сбросу или ТЗ на вентиляцию.</p>
-      <p class="m-fl__params">ХПК / БПК5 / взвешенные вещества / азот общий / фосфор</p>
-    </li>
-    <li class="rv">
-      <span class="m-fl__n">02</span>
-      <h3>Отбираем пробы и анализируем</h3>
-      <p>Отбор проб и первичный анализ сточных вод на своём оборудовании.</p>
-      <figure><img src="img/dobrush-clar.jpg" alt="Отстойник ЛОС Добрушской бумажной фабрики" loading="lazy"><figcaption>Добрушская бумажная фабрика</figcaption></figure>
-    </li>
-    <li class="rv">
-      <span class="m-fl__n">03</span>
-      <h3>Подбираем технологию и делаем проект</h3>
-      <p>Своё проектное подразделение.</p>
-      <figure><img src="img/dobrush-aerial.jpg" alt="ЛОС Добрушской бумажной фабрики сверху" loading="lazy"><figcaption>ЛОС 15 500 м³/сут, Добруш</figcaption></figure>
-    </li>
-    <li class="rv">
-      <span class="m-fl__n">04</span>
-      <h3>Поставляем, монтируем, запускаем</h3>
-      <p>Подбор, поставка, монтаж и пуско-наладка оборудования.</p>
-      <figure><img src="img/sariya-volga.jpg" alt="Монтаж перекрытия краном, САРИЯ Волга" loading="lazy"><figcaption>САРИЯ Волга, подъём 14 т</figcaption></figure>
-    </li>
-    <li class="rv">
-      <span class="m-fl__n">05</span>
-      <h3>Обслуживаем или эксплуатируем</h3>
-      <p>Поставка расходных материалов и химических средств или аутсорсинг очистки.</p>
-      <figure><img src="img/pruzh-blowers.jpg" alt="Оборудование ЛОС Пружанского молочного комбината" loading="lazy"><figcaption>ЛОС Пружанского молочного комбината</figcaption></figure>
-    </li>
-  </ol>
+<section class="s flow" id="lead"><div class="wrap">
+  <div class="sh rv"><div><p class="kick">Как начинаем работу</p><h2>От задачи до запуска в пять шагов</h2></div><p>Своё проектное подразделение, оборудование для первичного анализа сточных вод и собственное производство перекрытий в Бресте.</p></div>
+  <div class="flowline rv">
+    <div class="fl__ends"><span>Вход</span><span>Выход</span></div>
+    <ol class="fl">
+      <li class="st">
+        <span class="st__n">01</span>
+        <div class="st__media st__media--in" aria-hidden="true"><span>ХПК</span><span>БПК5</span><span>взвешенные вещества</span><span>азот общий</span><span>фосфор</span></div>
+        <h3>Присылаете задачу</h3>
+        <p>Состав стоков, расход, требования к сбросу или ТЗ на вентиляцию.</p>
+      </li>
+      <li class="st">
+        <span class="st__n">02</span>
+        <figure class="st__media"><img src="img/dobrush-clar.jpg" alt="Отстойник ЛОС Добрушской бумажной фабрики" loading="lazy"><figcaption>Добрушская бумажная фабрика</figcaption></figure>
+        <h3>Отбираем пробы и анализируем</h3>
+        <p>Отбор проб и первичный анализ сточных вод на своём оборудовании.</p>
+      </li>
+      <li class="st">
+        <span class="st__n">03</span>
+        <figure class="st__media"><img src="img/dobrush-aerial.jpg" alt="ЛОС Добрушской бумажной фабрики сверху" loading="lazy"><figcaption>ЛОС 15 500 м³/сут, Добруш</figcaption></figure>
+        <h3>Подбираем технологию и делаем проект</h3>
+        <p>Своё проектное подразделение.</p>
+      </li>
+      <li class="st">
+        <span class="st__n">04</span>
+        <figure class="st__media"><img src="img/sariya-volga.jpg" alt="Монтаж перекрытия краном, САРИЯ Волга" loading="lazy"><figcaption>САРИЯ Волга, подъём 14 т</figcaption></figure>
+        <h3>Поставляем, монтируем, запускаем</h3>
+        <p>Подбор, поставка, монтаж и пуско-наладка оборудования.</p>
+      </li>
+      <li class="st">
+        <span class="st__n">05</span>
+        <figure class="st__media"><img src="img/pruzh-blowers.jpg" alt="Оборудование ЛОС Пружанского молочного комбината" loading="lazy"><figcaption>ЛОС Пружанского молочного комбината</figcaption></figure>
+        <h3>Обслуживаем или эксплуатируем</h3>
+        <p>Поставка расходных материалов и химических средств или аутсорсинг очистки.</p>
+      </li>
+    </ol>
+  </div>
 </div></section>
 
 <section class="m m--mint m-cs"><div class="wrap">
