@@ -415,6 +415,190 @@ footer p{margin:0}
   .btn{height:50px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+/* ====== v11: средние разделы в духе cofactr ====== */
+.m{--m-ink:#12201A;--m-mute:#3D4B44;--m-line:rgba(18,32,26,.16);--m-lbl:#136424;position:relative;padding:clamp(72px,9vw,150px) 0;color:var(--m-ink)}
+.m--white{background:#FFFFFF}
+.m--cream{background:#F3F1EA}
+.m--mint{background:#D6F1DB;padding:clamp(56px,6vw,96px) 0}
+.m--pine{--m-ink:#F2F5F3;--m-mute:#C9D3CE;--m-line:rgba(201,211,206,.22);--m-lbl:#6CC59B;background:#183028}
+.m h3{font-weight:400}
+.m-lbl{margin:0 0 22px;font-size:15px;font-weight:500;letter-spacing:.01em;color:var(--m-lbl)}
+.m-h2{margin:0;font-weight:300;font-size:clamp(36px,4.3vw,72px);line-height:1.04;letter-spacing:-.045em;text-wrap:balance;max-width:16ch}
+.m-head{border-top:1px solid var(--m-line);padding-top:22px;margin-bottom:clamp(44px,5vw,84px)}
+.m-head--split{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 64px;align-items:end}
+.m-head__p{margin:0;font-size:18px;line-height:1.5;color:var(--m-mute);max-width:40ch}
+.m-lnk{display:inline-block;font-size:16px;color:inherit;border-bottom:1px solid currentColor;padding-bottom:2px}
+.m-lnk:hover{color:#2DBA4B}
+.m--white .m-lnk:hover,.m--cream .m-lnk:hover{color:#136424}
+.m-cap{margin:12px 0 0;font-size:14.5px;color:var(--m-mute)}
+.m img{width:100%;object-fit:cover}
+
+/* 1. О компании */
+.m-intro{padding-bottom:clamp(56px,6vw,96px)}
+.m-intro__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:24px 64px;align-items:start}
+.m-intro__grid .m-lbl{padding-top:.7em}
+.m-intro__say{margin:0;font-weight:300;font-size:clamp(28px,3.1vw,50px);line-height:1.16;letter-spacing:-.035em;max-width:30ch;text-wrap:pretty}
+.m-facts{margin:clamp(56px,7vw,112px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--m-line)}
+.m-facts div{padding:22px 32px 0 0}
+.m-facts div+div{padding-left:28px;border-left:1px solid var(--m-line)}
+.m-facts dt{font-weight:300;font-size:clamp(30px,2.6vw,44px);line-height:1.05;letter-spacing:-.04em}
+.m-facts dd{margin:12px 0 0;font-size:16px;line-height:1.45;color:var(--m-mute);max-width:26ch}
+
+/* 2. Услуги: список-переключатель + большое фото */
+.m-svc__box{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(40px,5vw,96px);min-height:clamp(560px,46vw,720px)}
+.m-svc__i{grid-column:1;border-top:1px solid var(--m-line)}
+.m-svc__i:last-child{border-bottom:1px solid var(--m-line)}
+.m-svc__t{display:grid;grid-template-columns:56px 1fr;align-items:baseline;width:100%;text-align:left;padding:26px 0;font-weight:300;font-size:clamp(24px,2.1vw,36px);line-height:1.15;letter-spacing:-.03em;color:#8FA79A;transition:color .25s}
+.m-svc__t span{font-size:15px;font-weight:500;letter-spacing:0;color:#6CC59B}
+.m-svc__t:hover,.m-svc__i.is-on .m-svc__t{color:#FAFAFA}
+.m-svc__d{display:none;padding:0 0 32px 56px}
+.m-svc__i.is-on .m-svc__d{display:block}
+.m-svc__list{margin:0;font-size:17px;line-height:1.6;color:var(--m-mute);max-width:52ch}
+.m-svc__ex{margin:26px 0 24px;font-size:15.5px;line-height:1.5;color:var(--m-mute);max-width:44ch}
+.m-svc__ex b{display:block;margin-bottom:6px;font-weight:300;font-size:clamp(30px,2.4vw,40px);letter-spacing:-.04em;color:#D6F1DB;line-height:1.1}
+.m-svc__img{margin:0;position:absolute;top:0;right:0;bottom:0;width:calc(50% - clamp(20px,2.5vw,48px));opacity:0;transition:opacity .5s ease;pointer-events:none}
+.m-svc__img img{height:100%}
+.m-svc__i.is-on .m-svc__img{opacity:1}
+
+/* 3. Проекты: кейс на всю ширину + индекс */
+.m-case{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);background:#FFFFFF;margin-right:var(--edge);margin-bottom:clamp(56px,6vw,96px)}
+.m-case__img{margin:0;min-height:clamp(440px,42vw,680px)}
+.m-case__img img{height:100%}
+.m-case__body{padding:clamp(28px,3vw,52px) clamp(24px,3vw,56px) clamp(28px,3vw,48px)}
+.m-case__n{margin:0 0 18px;font-size:15px;color:var(--m-mute)}
+.m-case__h{margin:0;font-weight:300;font-size:clamp(28px,2.4vw,42px);line-height:1.08;letter-spacing:-.04em}
+.m-case__dir{margin:12px 0 0;font-size:15px;font-weight:500;color:#136424}
+.m-case__p{margin:18px 0 0;font-size:16.5px;line-height:1.55;color:var(--m-mute)}
+.m-case__dl{margin:26px 0 0}
+.m-case__dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px;align-items:baseline;padding:11px 0;border-top:1px solid var(--m-line)}
+.m-case__dl dt{font-size:19px;font-weight:400;letter-spacing:-.02em;white-space:nowrap}
+.m-case__dl dd{margin:0;font-size:15px;line-height:1.4;color:var(--m-mute)}
+.m-idx{list-style:none;margin:0;padding:0;border-top:1px solid var(--m-line)}
+.m-idx li{display:grid;grid-template-columns:48px 168px minmax(0,1.3fr) minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:start;padding:28px 0;border-bottom:1px solid var(--m-line)}
+.m-idx__n{font-size:15px;color:var(--m-mute);padding-top:6px}
+.m-idx__img{aspect-ratio:4/3;height:auto}
+.m-idx__name h3{margin:0;font-size:clamp(20px,1.6vw,26px);line-height:1.2;letter-spacing:-.025em}
+.m-idx__name p{margin:8px 0 0;font-size:15px;font-weight:500;color:#136424}
+.m-idx__big{margin:0;font-weight:300;font-size:clamp(26px,2.3vw,38px);line-height:1.08;letter-spacing:-.04em;white-space:nowrap}
+.m-idx__txt{margin:0;font-size:15.5px;line-height:1.5;color:var(--m-mute);padding-top:6px}
+.m-more{display:flex;align-items:center;justify-content:space-between;gap:24px 48px;margin-top:40px}
+.m-more p{margin:0;font-size:16px;color:var(--m-mute);max-width:70ch}
+
+/* 4. Перекрытия */
+.m-cov__grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(40px,5vw,96px);align-items:start}
+.m-cov__p{margin:28px 0 0;font-size:17.5px;line-height:1.6;color:var(--m-mute);max-width:52ch}
+.m-spec{margin:44px 0 0;border-top:1px solid var(--m-line)}
+.m-spec div{display:grid;grid-template-columns:minmax(150px,.9fr) minmax(0,1.1fr);gap:20px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--m-line)}
+.m-spec dt{font-weight:300;font-size:clamp(28px,2.3vw,40px);letter-spacing:-.04em;line-height:1.1;color:#136424;white-space:nowrap}
+.m-spec dd{margin:0;font-size:16px;color:var(--m-mute)}
+.m-cov__pics{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin-right:calc(-1 * var(--edge))}
+.m-cov__a{grid-column:1/-1;aspect-ratio:16/10;height:auto}
+.m-cov__b,.m-cov__c{height:clamp(200px,19vw,330px)}
+.m-cov__pics .m-cap{grid-column:1/-1;margin-top:2px}
+
+/* 5. Аутсорсинг */
+.m-out__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px clamp(40px,6vw,120px);align-items:start}
+.m-out__side{position:sticky;top:40px}
+.m-out__p{margin:28px 0 0;font-size:18px;line-height:1.55;color:var(--m-mute);max-width:44ch}
+.m-out__big{margin:clamp(40px,5vw,80px) 0 0;font-weight:300;font-size:clamp(72px,8vw,140px);line-height:.9;letter-spacing:-.06em;color:#D6F1DB}
+.m-out__big span{display:block;margin-top:14px;font-size:16px;letter-spacing:0;color:#6CC59B;font-weight:500}
+.m-out__steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--m-line)}
+.m-out__steps li{padding:30px 0 34px;border-bottom:1px solid var(--m-line)}
+.m-out__n{display:block;font-size:15px;font-weight:500;color:#F5A070}
+.m-out__steps h3{margin:12px 0 0;font-weight:300;font-size:clamp(28px,2.6vw,44px);line-height:1.08;letter-spacing:-.04em}
+.m-out__steps p{margin:14px 0 0;font-size:17px;line-height:1.55;color:var(--m-mute);max-width:52ch}
+.m-out__note{margin:clamp(48px,5vw,80px) 0 0;padding-top:22px;border-top:1px solid var(--m-line);font-size:16px;color:var(--m-mute);max-width:none}
+
+/* 6. Письма */
+.m-let__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:48px clamp(40px,5vw,96px);align-items:start}
+.m-let__p{margin:24px 0 0;font-size:17px;line-height:1.55;color:var(--m-mute);max-width:40ch}
+.m-let__certs{margin:44px 0 0;border-top:1px solid var(--m-line)}
+.m-let__certs div{padding:16px 0;border-bottom:1px solid var(--m-line)}
+.m-let__certs dt{font-size:17px;font-weight:500}
+.m-let__certs dd{margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--m-mute)}
+.m-let__strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;margin-right:calc(-1 * var(--edge));padding-right:var(--edge);scrollbar-width:thin;scrollbar-color:#136424 transparent}
+.m-let__strip a{flex:0 0 auto;scroll-snap-align:start;background:#FFFFFF;padding:10px;border:1px solid var(--m-line);transition:border-color .2s}
+.m-let__strip a:hover{border-color:#136424}
+.m-let__strip img{height:clamp(340px,32vw,500px);width:auto;object-fit:contain}
+
+/* 7. Пять шагов */
+.m-fl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--m-line)}
+.m-fl li{position:relative;padding:22px 24px 0 0;display:flex;flex-direction:column}
+.m-fl li+li{padding-left:24px;border-left:1px solid var(--m-line)}
+.m-fl li::before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;background:#EB6726}
+.m-fl li+li::before{left:-4px}
+.m-fl__n{font-weight:300;font-size:clamp(44px,4vw,68px);line-height:1;letter-spacing:-.05em;color:#136424}
+.m-fl h3{margin:26px 0 0;font-size:20px;line-height:1.25;letter-spacing:-.02em;font-weight:500}
+.m-fl p{margin:10px 0 0;font-size:16px;line-height:1.5;color:var(--m-mute)}
+.m-fl figure{margin:auto 0 0;padding-top:24px}
+.m-fl figure img{aspect-ratio:4/5;height:auto}
+.m-fl figcaption{margin-top:10px;min-height:2.9em;font-size:14px;line-height:1.45;color:var(--m-mute)}
+.m-fl__params{margin-top:auto!important;padding-top:24px;font-size:15px!important;color:#136424!important;font-weight:500;line-height:1.7!important}
+
+/* Контакты: мятная полоса */
+.m-cs__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px clamp(40px,6vw,120px);align-items:start}
+.m-cs__lead{margin:0;font-weight:300;font-size:clamp(30px,3vw,50px);line-height:1.08;letter-spacing:-.04em;max-width:18ch}
+.m-cs__meta{margin:20px 0 32px;font-size:16px;color:var(--m-mute)}
+.m-cs__r{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(18,32,26,.22)}
+.m-cs__r a{padding:18px 20px 20px 0;border-bottom:1px solid rgba(18,32,26,.22);font-weight:300;font-size:clamp(22px,1.9vw,32px);letter-spacing:-.03em;line-height:1.15;white-space:nowrap}
+.m-cs__r a:nth-child(even){padding-left:20px;border-left:1px solid rgba(18,32,26,.22)}
+.m-cs__r a:hover{color:#136424}
+.m-cs__r small{display:block;margin-bottom:8px;font-size:14px;font-weight:500;letter-spacing:0;color:#136424;white-space:normal}
+
+@media (max-width:1100px){
+  .m-head--split{grid-template-columns:1fr}
+  .m-intro__grid{grid-template-columns:1fr}
+  .m-intro__grid .m-lbl{padding-top:0}
+  .m-facts{grid-template-columns:1fr 1fr}
+  .m-facts div:nth-child(3){padding-left:0;border-left:0}
+  .m-facts div:nth-child(n+3){margin-top:28px}
+  .m-svc__box{grid-template-columns:1fr;min-height:0}
+  .m-svc__img{position:static;width:auto;opacity:1;display:none;margin:0 0 32px 56px}
+  .m-svc__i.is-on .m-svc__img{display:block}
+  .m-svc__img img{height:auto;aspect-ratio:16/10}
+  .m-case{grid-template-columns:1fr;margin-right:0}
+  .m-case__img{min-height:0}
+  .m-case__img img{aspect-ratio:16/9;height:auto}
+  .m-idx li{grid-template-columns:40px 140px minmax(0,1fr) minmax(0,1fr);gap:20px 24px}
+  .m-idx__txt{grid-column:3/-1}
+  .m-cov__grid,.m-out__grid,.m-let__grid,.m-cs__grid{grid-template-columns:1fr}
+  .m-cov__pics{margin-right:0}
+  .m-out__side{position:static}
+  .m-fl{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:44px}
+  .m-fl li:nth-child(4){padding-left:0;border-left:0}
+  .m-fl li:nth-child(4)::before{left:0}
+  .m-let__strip{margin-right:calc(-1 * var(--gut));padding-right:var(--gut)}
+}
+@media (max-width:760px){
+  .m-facts{grid-template-columns:1fr}
+  .m-facts div,.m-facts div+div{padding:18px 0;border-left:0;border-bottom:1px solid var(--m-line);margin:0}
+  .m-facts div:nth-child(n+3){margin-top:0}
+  .m-svc__t{grid-template-columns:40px 1fr;padding:22px 0}
+  .m-svc__d{padding-left:0}
+  .m-svc__img{margin-left:0}
+  .m-svc__i .m-svc__d,.m-svc__i .m-svc__img{display:block}
+  .m-svc__t{color:#FAFAFA;pointer-events:none}
+  .m-case__dl dt{white-space:normal}
+  .m-idx li{grid-template-columns:96px minmax(0,1fr);gap:14px 18px;padding:22px 0}
+  .m-idx__n{display:none}
+  .m-idx__img{grid-row:span 2}
+  .m-idx__big,.m-idx__txt{grid-column:1/-1}
+  .m-idx__big{white-space:normal}
+  .m-idx__txt{padding-top:0}
+  .m-more{flex-direction:column;align-items:flex-start}
+  .m-spec div{grid-template-columns:1fr;gap:4px}
+  .m-cov__pics{grid-template-columns:1fr 1fr}
+  .m-cov__b,.m-cov__c{height:auto;aspect-ratio:4/3}
+  .m-fl figcaption{min-height:0}
+  .m-fl{grid-template-columns:1fr;row-gap:0;border-top:0}
+  .m-fl li,.m-fl li+li{padding:22px 0 30px;border-left:0;border-top:1px solid var(--m-line)}
+  .m-fl li::before,.m-fl li+li::before{left:0}
+  .m-fl figure img{aspect-ratio:16/10}
+  .m-cs__r{grid-template-columns:1fr}
+  .m-cs__r a,.m-cs__r a:nth-child(even){padding:16px 0;border-left:0;white-space:normal}
+  .m-cs__mail{word-break:break-all}
+  .m-let__strip img{height:300px}
+}
 
 /* ====== вариант цвета: общие правки читаемости ====== */
 :root{--c-mute:#3D4B44;--orange-deep:#9A3D12;--c-line:rgba(18,32,26,.18)}
@@ -524,178 +708,231 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
   </a>
 </main>
 
-<div class="th-light bg-white facts" id="about"><div class="wrap">
-  <div class="f rv"><b>2004</b><span>год регистрации ИООО «Эко-Энерго»</span></div>
-  <div class="f rv"><b>Аттестат</b><span>Минстройархитектуры РБ на СМР и спецработы</span></div>
-  <div class="f rv"><b>ISO 9001</b><span>сертификат с 2016, подтверждён в 2019</span></div>
-  <div class="f rv"><b>Брест</b><span>своё производство перекрытий с 2019, сертификат БелТПП</span></div>
-</div></div>
-
-<section class="s s--light" id="services"><div class="wrap">
-  <div class="sh rv"><div><p class="kick">Услуги</p><h2>Три направления, одна команда от проекта до запуска</h2></div><p>Проектируем, подбираем технологию под состав стоков, поставляем оборудование, монтируем и запускаем. Если нужно, остаёмся на объекте и эксплуатируем его сами.</p></div>
-  <div class="dtable">
-    <div class="drow rv">
-      <img src="img/usl-och.jpg" alt="Очистные сооружения" loading="lazy">
-      <div><span class="n">01</span><h3>Очистка промышленных и коммунальных стоков</h3><ul><li>технологическое проектирование</li><li>подбор технологии очистки под состав стоков и требования природоохранного законодательства</li><li>подбор, поставка, монтаж и пуско-наладка оборудования</li><li>поставка расходных материалов и химических средств</li></ul></div>
-      <div class="ex"><b>15 500 м³/сут</b><p>ЛОС Добрушской бумажной фабрики «Герой труда», вместе с водоподготовкой на 18 000 м³/сут</p></div>
-      <a class="lnk" href="#">Подробнее</a>
-    </div>
-    <div class="drow rv">
-      <img src="img/usl-steklo.jpg" alt="Перекрытие из стеклопластика на резервуаре" loading="lazy">
-      <div><span class="n">02</span><h3>Перекрытия из композитных материалов</h3><ul><li>расчёт под снеговую и ветровую нагрузку</li><li>изготовление в Бресте и монтаж</li><li>неподвижные и вращающиеся вместе со скребками</li><li>подбор технологии очистки дурнопахнущих газов</li></ul></div>
-      <div class="ex"><b>Ø 15 и 24 м</b><p>два самонесущих перекрытия без центральной опоры, ОЭЗ «Алабуга», Татарстан, 2020</p></div>
-      <a class="lnk" href="#covers">Подробнее</a>
-    </div>
-    <div class="drow rv">
-      <img src="img/usl-vent.jpg" alt="Вентиляционное оборудование в цехе" loading="lazy">
-      <div><span class="n">03</span><h3>Промышленная вентиляция и кондиционирование</h3><ul><li>проектирование, поставка, монтаж и пуско-наладка</li><li>прецизионные промышленные кондиционеры</li><li>автоматизация и контроль параметров через интернет</li><li>VTS CLIMA, FRAPOL, LINDAB, DOSPEL POLSKA</li></ul></div>
-      <div class="ex"><b>4 000 000+ м³/ч</b><p>вентиляция и кондиционирование для «Савушкин продукт» в Бресте, Пинске, Столине и Каменце за 2010–2020</p></div>
-      <a class="lnk" href="#">Подробнее</a>
-    </div>
+<section class="m m--white m-intro" id="about"><div class="wrap">
+  <div class="m-intro__grid">
+    <p class="m-lbl rv">О компании</p>
+    <p class="m-intro__say rv">Проектируем, подбираем технологию под состав стоков, поставляем оборудование, монтируем и запускаем. Если нужно, остаёмся на объекте и эксплуатируем его сами.</p>
   </div>
+  <dl class="m-facts rv">
+    <div><dt>2004</dt><dd>год регистрации ИООО «Эко-Энерго»</dd></div>
+    <div><dt>Аттестат</dt><dd>Минстройархитектуры РБ на СМР и спецработы</dd></div>
+    <div><dt>ISO 9001</dt><dd>сертификат с 2016, подтверждён в 2019</dd></div>
+    <div><dt>Брест</dt><dd>своё производство перекрытий с 2019, сертификат БелТПП</dd></div>
+  </dl>
 </div></section>
 
-<section class="th-green s s--dark" id="objects"><div class="wrap">
-  <div class="sh rv"><div><p class="kick">Проекты</p><h2>Объекты, которые уже работают</h2></div><p>Молочные комбинаты, бумажная фабрика, предприятия «Сария» в Беларуси и Татарстане, бизнес-центр в Бресте.</p></div>
-  <article class="pass big rv">
-      <div class="media"><img src="img/dobrush.jpg" alt="Локальные очистные сооружения Добрушской бумажной фабрики" loading="lazy"></div>
-      <div class="body">
-        <div class="dir">Очистка стоков / Гомельская обл.</div>
-        <h3>Добрушская бумажная фабрика «Герой труда»</h3>
-        <p>Водоподготовка и локальные очистные сооружения фабрики: анаэробный реактор высотой 28 м, сбор биогаза, обезвоживание ила до 23 т/сут.</p>
-        <dl>
-          <dt>15 500 м³/сут</dt><dd>производительность ЛОС</dd>
-          <dt>18 000 м³/сут</dt><dd>подготовка технологической воды</dd>
-          <dt>Ø 13,5 × 28 м</dt><dd>анаэробный реактор на 4000 м³</dd>
-          <dt>до 17 700 м³/сут</dt><dd>биогаза идёт на нужды фабрики</dd>
-          <dt>до 50 мгО₂/л</dt><dd>ХПК очищенной воды на выходе</dd>
-        </dl>
+<section class="m m--pine m-svc" id="services"><div class="wrap">
+  <header class="m-head rv">
+    <p class="m-lbl">Услуги</p>
+    <h2 class="m-h2">Три направления, одна команда от&nbsp;проекта до&nbsp;запуска</h2>
+  </header>
+  <div class="m-svc__box" data-tabs>
+    <article class="m-svc__i is-on">
+      <button class="m-svc__t" type="button" aria-expanded="true"><span>01</span>Очистка промышленных и коммунальных стоков</button>
+      <div class="m-svc__d">
+        <p class="m-svc__list">Технологическое проектирование / подбор технологии очистки под состав стоков и требования природоохранного законодательства / подбор, поставка, монтаж и пуско-наладка оборудования / поставка расходных материалов и химических средств</p>
+        <p class="m-svc__ex"><b>15 500 м³/сут</b>ЛОС Добрушской бумажной фабрики «Герой труда», вместе с водоподготовкой на 18 000 м³/сут</p>
+        <a class="m-lnk" href="#">Подробнее</a>
       </div>
+      <figure class="m-svc__img"><img src="img/dobrush-reactor.jpg" alt="Анаэробный реактор ЛОС Добрушской бумажной фабрики" loading="lazy"></figure>
     </article>
-  <p class="swipe">Ещё 4 объекта, листайте вбок →</p>
-  <div class="pgrid">
-    <article class="pass rv">
-      <img src="img/sariya-volga.jpg" alt="Монтаж перекрытия из стеклопластика краном" loading="lazy">
-      <div class="body"><div class="dir">Перекрытия / Татарстан, 2020</div><h3>ООО «САРИЯ Био-Индастрис Волга»</h3>
-      <dl><dt>Ø 15 м, Ø 24 м</dt><dd>два самонесущих перекрытия без центральной опоры</dd><dt>14 т</dt><dd>подняли краном на 150 т на высоту 6 м</dd></dl></div>
+    <article class="m-svc__i">
+      <button class="m-svc__t" type="button" aria-expanded="false"><span>02</span>Перекрытия из композитных материалов</button>
+      <div class="m-svc__d">
+        <p class="m-svc__list">Расчёт под снеговую и ветровую нагрузку / изготовление в Бресте и монтаж / неподвижные и вращающиеся вместе со скребками / подбор технологии очистки дурнопахнущих газов</p>
+        <p class="m-svc__ex"><b>Ø 15 и 24 м</b>два самонесущих перекрытия без центральной опоры, ОЭЗ «Алабуга», Татарстан, 2020</p>
+        <a class="m-lnk" href="#covers">Подробнее</a>
+      </div>
+      <figure class="m-svc__img"><img src="img/usl-steklo.jpg" alt="Перекрытие из стеклопластика на резервуаре" loading="lazy"></figure>
     </article>
-    <article class="pass rv">
-      <img src="img/santa.jpg" alt="Завод Санта Бремор" loading="lazy" style="object-position:50% 85%">
-      <div class="body"><div class="dir">Промышленная вентиляция</div><h3>СП «Санта Бремор»</h3>
-      <dl><dt>434 000 м³/ч</dt><dd>суммарная производительность установок</dd></dl></div>
-    </article>
-    <article class="pass rv">
-      <img src="img/pruzh.jpg" alt="ЛОС Пружанского молочного комбината" loading="lazy">
-      <div class="body"><div class="dir">Очистка стоков / Пружаны, 2017</div><h3>ОАО «Пружанский молочный комбинат»</h3>
-      <dl><dt>3200 → 16</dt><dd>ХПК, мг/дм³, на входе и на выходе</dd><dt>2000 м³</dt><dd>ферментатор, модульная котельная на биогазе</dd><dt>3 человека</dt><dd>обслуживают ЛОС, параметры мы контролируем через интернет</dd></dl></div>
-    </article>
-    <article class="pass rv">
-      <img src="img/savushkin.jpg" alt="Камера созревания сыра" loading="lazy">
-      <div class="body"><div class="dir">Вентиляция / 2010–2020</div><h3>ОАО «Савушкин продукт»</h3>
-      <dl><dt>8 камер</dt><dd>созревания сыра по 2400 м³</dd><dt>±0,5 °C / ±1%</dt><dd>точность по температуре и влажности во всём объёме</dd></dl></div>
+    <article class="m-svc__i">
+      <button class="m-svc__t" type="button" aria-expanded="false"><span>03</span>Промышленная вентиляция и кондиционирование</button>
+      <div class="m-svc__d">
+        <p class="m-svc__list">Проектирование, поставка, монтаж и пуско-наладка / прецизионные промышленные кондиционеры / автоматизация и контроль параметров через интернет / VTS CLIMA, FRAPOL, LINDAB, DOSPEL POLSKA</p>
+        <p class="m-svc__ex"><b>4 000 000+ м³/ч</b>вентиляция и кондиционирование для «Савушкин продукт» в Бресте, Пинске, Столине и Каменце за 2010–2020</p>
+        <a class="m-lnk" href="#">Подробнее</a>
+      </div>
+      <figure class="m-svc__img"><img src="img/savushkin-roof.jpg" alt="Воздуховоды на кровле, «Савушкин продукт»" loading="lazy"></figure>
     </article>
   </div>
-  <div class="allobj rv"><a class="btn" href="#">Все 8 объектов<span class="disc"><svg viewBox="0 0 4.5 8" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M.6.6 4 4 .6 7.4"/></svg></span></a><span>Ещё: УП «Сария» (ОС 240 м³/сут), Кобринский маслосырзавод (13 ПВУ с рекуперацией), БЦ «Брест-Деловой»</span></div>
 </div></section>
 
-<section class="bg-white s s--light covers" id="covers"><div class="wrap">
-  <div class="rv">
-    <p class="kick">Своё производство / Брест</p>
-    <h2>Перекрытия из стеклопластика, которые закрывают запах над отстойником</h2>
-    <p class="t">Делаем из армированного стеклопластика на полиэфирных и винилэфирных смолах. Ставим на первичные отстойники, иловые площадки и другие ёмкости, где нужно убрать запах или держать температуру. Перекрытие может стоять неподвижно или вращаться вместе со скребками.</p>
-    <div class="spec">
-      <div><b>до 480</b><span>кг/м² снеговой нагрузки по расчёту</span></div>
-      <div><b>до −57 °C</b><span>расчётная температура</span></div>
-      <div><b>Ø 50 м</b><span>самое большое изготовленное перекрытие</span></div>
-      <div><b>RAL</b><span>цвет внешнего покрытия на выбор</span></div>
+<section class="m m--cream m-obj" id="objects"><div class="wrap">
+  <header class="m-head m-head--split rv">
+    <div><p class="m-lbl">Проекты</p><h2 class="m-h2">Объекты, которые уже работают</h2></div>
+    <p class="m-head__p">Молочные комбинаты, бумажная фабрика, предприятия «Сария» в Беларуси и Татарстане, бизнес-центр в Бресте.</p>
+  </header>
+</div>
+  <article class="m-case rv">
+    <figure class="m-case__img"><img src="img/dobrush.jpg" alt="Локальные очистные сооружения Добрушской бумажной фабрики" loading="lazy"></figure>
+    <div class="m-case__body">
+      <p class="m-case__n">01 / 05</p>
+      <h3 class="m-case__h">Добрушская бумажная фабрика «Герой труда»</h3>
+      <p class="m-case__dir">Очистка стоков / Гомельская обл.</p>
+      <p class="m-case__p">Водоподготовка и локальные очистные сооружения фабрики: анаэробный реактор высотой 28 м, сбор биогаза, обезвоживание ила до 23 т/сут.</p>
+      <dl class="m-case__dl">
+        <div><dt>15 500 м³/сут</dt><dd>производительность ЛОС</dd></div>
+        <div><dt>18 000 м³/сут</dt><dd>подготовка технологической воды</dd></div>
+        <div><dt>Ø 13,5 × 28 м</dt><dd>анаэробный реактор на 4000 м³</dd></div>
+        <div><dt>до 17 700 м³/сут</dt><dd>биогаза идёт на нужды фабрики</dd></div>
+        <div><dt>до 50 мгО₂/л</dt><dd>ХПК очищенной воды на выходе</dd></div>
+      </dl>
+    </div>
+  </article>
+<div class="wrap">
+  <ol class="m-idx">
+    <li class="rv">
+      <span class="m-idx__n">02</span>
+      <img class="m-idx__img" src="img/sariya-volga.jpg" alt="Монтаж перекрытия из стеклопластика краном" loading="lazy">
+      <div class="m-idx__name"><h3>ООО «САРИЯ Био-Индастрис Волга»</h3><p>Перекрытия / Татарстан, 2020</p></div>
+      <p class="m-idx__big">Ø 15 м, Ø 24 м</p>
+      <p class="m-idx__txt">два самонесущих перекрытия без центральной опоры. 14 т подняли краном на 150 т на высоту 6 м</p>
+    </li>
+    <li class="rv">
+      <span class="m-idx__n">03</span>
+      <img class="m-idx__img" src="img/santa.jpg" alt="Завод Санта Бремор" loading="lazy" style="object-position:50% 85%">
+      <div class="m-idx__name"><h3>СП «Санта Бремор»</h3><p>Промышленная вентиляция</p></div>
+      <p class="m-idx__big">434 000 м³/ч</p>
+      <p class="m-idx__txt">суммарная производительность установок</p>
+    </li>
+    <li class="rv">
+      <span class="m-idx__n">04</span>
+      <img class="m-idx__img" src="img/pruzh.jpg" alt="ЛОС Пружанского молочного комбината" loading="lazy">
+      <div class="m-idx__name"><h3>ОАО «Пружанский молочный комбинат»</h3><p>Очистка стоков / Пружаны, 2017</p></div>
+      <p class="m-idx__big">3200 → 16</p>
+      <p class="m-idx__txt">ХПК, мг/дм³, на входе и на выходе. Ферментатор на 2000 м³, модульная котельная на биогазе. ЛОС обслуживают 3 человека, параметры мы контролируем через интернет</p>
+    </li>
+    <li class="rv">
+      <span class="m-idx__n">05</span>
+      <img class="m-idx__img" src="img/savushkin.jpg" alt="Камера созревания сыра" loading="lazy">
+      <div class="m-idx__name"><h3>ОАО «Савушкин продукт»</h3><p>Вентиляция / 2010–2020</p></div>
+      <p class="m-idx__big">±0,5 °C / ±1%</p>
+      <p class="m-idx__txt">8 камер созревания сыра по 2400 м³, точность по температуре и влажности во всём объёме</p>
+    </li>
+  </ol>
+  <div class="m-more rv">
+    <p>Ещё: УП «Сария» (ОС 240 м³/сут), Кобринский маслосырзавод (13 ПВУ с рекуперацией), БЦ «Брест-Деловой»</p>
+    <a class="btn" href="#">Все 8 объектов<span class="disc"><svg viewBox="0 0 4.5 8" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M.6.6 4 4 .6 7.4"/></svg></span></a>
+  </div>
+</div></section>
+
+<section class="m m--white m-cov" id="covers"><div class="wrap">
+  <div class="m-cov__grid">
+    <div class="m-cov__txt rv">
+      <p class="m-lbl">Своё производство / Брест</p>
+      <h2 class="m-h2">Перекрытия из стеклопластика, которые закрывают запах над&nbsp;отстойником</h2>
+      <p class="m-cov__p">Делаем из армированного стеклопластика на полиэфирных и винилэфирных смолах. Ставим на первичные отстойники, иловые площадки и другие ёмкости, где нужно убрать запах или держать температуру. Перекрытие может стоять неподвижно или вращаться вместе со скребками.</p>
+      <dl class="m-spec">
+        <div><dt>до 480</dt><dd>кг/м² снеговой нагрузки по расчёту</dd></div>
+        <div><dt>до −57 °C</dt><dd>расчётная температура</dd></div>
+        <div><dt>Ø 50 м</dt><dd>самое большое изготовленное перекрытие</dd></div>
+        <div><dt>RAL</dt><dd>цвет внешнего покрытия на выбор</dd></div>
+      </dl>
+    </div>
+    <div class="m-cov__pics rv">
+      <img class="m-cov__a" src="img/sariya-volga-2.jpg" alt="Перекрытие на резервуаре" loading="lazy">
+      <img class="m-cov__b" src="img/sariya-volga-3.jpg" alt="Сборка панелей перекрытия" loading="lazy">
+      <img class="m-cov__c" src="img/onas-steklo.jpg" alt="Перекрытие из стеклопластика" loading="lazy">
+      <p class="m-cap">Фото с объектов заказчиков. Круглые и прямоугольные ёмкости.</p>
     </div>
   </div>
-  <div class="rv">
-    <div class="cimgs"><img src="img/sariya-volga-2.jpg" alt="Перекрытие на резервуаре" loading="lazy"><img src="img/sariya-volga-3.jpg" alt="Сборка панелей перекрытия" loading="lazy"><img src="img/onas-steklo.jpg" alt="Перекрытие из стеклопластика" loading="lazy"></div>
-    <p class="cap">Фото с объектов заказчиков. Круглые и прямоугольные ёмкости.</p>
-  </div>
 </div></section>
 
-<section class="th-light bg-cream s s--deep"><div class="wrap">
-  <div class="sh rv"><div><p class="kick">Аутсорсинг очистки</p><h2>Можно не строить очистные самим, а отдать их нам</h2></div><p>Мы строим или реконструируем сооружения, сами их эксплуатируем и отвечаем за качество стоков на выходе. Вы платите за очищенный объём.</p></div>
-  <div class="steps">
-    <div class="rv"><b>Шаг 1</b><h3>Строим или реконструируем</h3><p>Технология, проект, оборудование, монтаж и запуск за нами.</p></div>
-    <div class="rv"><b>Шаг 2</b><h3>Эксплуатируем 5–15 лет</h3><p>Персонал наш. Оплата: постоянная часть за строительство и обслуживание плюс переменная по факту очищенных стоков.</p></div>
-    <div class="rv"><b>Шаг 3</b><h3>Объект переходит к вам</h3><p>В договоре можно прописать, что через 5 или 10 лет сооружения становятся вашими. Дальше обслуживаем мы или вы сами.</p></div>
-  </div>
-  <p class="note rv">Ещё по стокам: технологические решения для строительства и реконструкции очистных сооружений, отбор проб и анализы сточных вод.</p>
-</div></section>
-
-<section class="bg-white s s--light" id="letters"><div class="wrap">
-  <div class="sh rv"><div><p class="kick">Отзывы</p><h2>Благодарственные письма заказчиков</h2></div><p>Письма от предприятий, для которых мы строили и запускали объекты. Оригиналы откроются по клику.</p></div>
-  <div class="lrow rv">
-    <a href="img/otz1.jpg" target="_blank"><img src="img/otz1.jpg" alt="Благодарственное письмо 1" loading="lazy"></a>
-    <a href="img/otz2.jpg" target="_blank"><img src="img/otz2.jpg" alt="Благодарственное письмо 2" loading="lazy"></a>
-    <a href="img/otz-dobrush.jpg" target="_blank"><img src="img/otz-dobrush.jpg" alt="Письмо Добрушской бумажной фабрики" loading="lazy"></a>
-    <a href="img/otz-saria.jpg" target="_blank"><img src="img/otz-saria.jpg" alt="Письмо УП «Сария»" loading="lazy"></a>
-    <a href="img/otz3.jpg" target="_blank"><img src="img/otz3.jpg" alt="Благодарственное письмо 3" loading="lazy"></a>
-    <a href="img/otz4.jpg" target="_blank"><img src="img/otz4.jpg" alt="Благодарственное письмо 4" loading="lazy"></a>
-    <a href="img/otz5.jpg" target="_blank"><img src="img/otz5.jpg" alt="Благодарственное письмо 5" loading="lazy"></a>
-    <a href="img/otz6.jpg" target="_blank"><img src="img/otz6.jpg" alt="Благодарственное письмо 6" loading="lazy"></a>
-    <a href="img/cert-perekr.jpg" target="_blank"><img src="img/cert-perekr.jpg" alt="Сертификат продукции собственного производства БелТПП" loading="lazy"></a>
-  </div>
-  <div class="certs rv">
-    <div><b>Аттестат Минстройархитектуры РБ</b>строительно-монтажные и специальные работы: сети и системы отопления, вентиляции, кондиционирования, сантехработы</div>
-    <div><b>СТБ ISO 9001</b>выдан в 2016, подтверждён в 2019</div>
-    <div><b>Обучение у производителей</b>специалисты прошли обучение у европейских производителей оборудования</div>
-  </div>
-</div></section>
-
-<section class="s flow" id="lead"><div class="wrap">
-  <div class="sh rv"><div><p class="kick">Как начинаем работу</p><h2>От задачи до запуска в пять шагов</h2></div><p>Своё проектное подразделение, оборудование для первичного анализа сточных вод и собственное производство перекрытий в Бресте.</p></div>
-  <div class="flowline rv">
-    <div class="fl__ends"><span>Вход</span><span>Выход</span></div>
-    <ol class="fl">
-      <li class="st">
-        <span class="st__n">01</span>
-        <div class="st__media st__media--in" aria-hidden="true"><span>ХПК</span><span>БПК5</span><span>взвешенные вещества</span><span>азот общий</span><span>фосфор</span></div>
-        <h3>Присылаете задачу</h3>
-        <p>Состав стоков, расход, требования к сбросу или ТЗ на вентиляцию.</p>
-      </li>
-      <li class="st">
-        <span class="st__n">02</span>
-        <figure class="st__media"><img src="img/dobrush-clar.jpg" alt="Отстойник ЛОС Добрушской бумажной фабрики" loading="lazy"><figcaption>Добрушская бумажная фабрика</figcaption></figure>
-        <h3>Отбираем пробы и анализируем</h3>
-        <p>Отбор проб и первичный анализ сточных вод на своём оборудовании.</p>
-      </li>
-      <li class="st">
-        <span class="st__n">03</span>
-        <figure class="st__media"><img src="img/dobrush-aerial.jpg" alt="ЛОС Добрушской бумажной фабрики сверху" loading="lazy"><figcaption>ЛОС 15 500 м³/сут, Добруш</figcaption></figure>
-        <h3>Подбираем технологию и делаем проект</h3>
-        <p>Своё проектное подразделение.</p>
-      </li>
-      <li class="st">
-        <span class="st__n">04</span>
-        <figure class="st__media"><img src="img/sariya-volga.jpg" alt="Монтаж перекрытия краном, САРИЯ Волга" loading="lazy"><figcaption>САРИЯ Волга, подъём 14 т</figcaption></figure>
-        <h3>Поставляем, монтируем, запускаем</h3>
-        <p>Подбор, поставка, монтаж и пуско-наладка оборудования.</p>
-      </li>
-      <li class="st">
-        <span class="st__n">05</span>
-        <figure class="st__media"><img src="img/pruzh-blowers.jpg" alt="Оборудование ЛОС Пружанского молочного комбината" loading="lazy"><figcaption>ЛОС Пружанского молочного комбината</figcaption></figure>
-        <h3>Обслуживаем или эксплуатируем</h3>
-        <p>Поставка расходных материалов и химических средств или аутсорсинг очистки.</p>
-      </li>
+<section class="m m--pine m-out"><div class="wrap">
+  <div class="m-out__grid">
+    <div class="m-out__side rv">
+      <p class="m-lbl">Аутсорсинг очистки</p>
+      <h2 class="m-h2">Можно не строить очистные самим, а&nbsp;отдать их нам</h2>
+      <p class="m-out__p">Мы строим или реконструируем сооружения, сами их эксплуатируем и отвечаем за качество стоков на выходе. Вы платите за очищенный объём.</p>
+      <p class="m-out__big">5–15 <span>лет эксплуатируем сами</span></p>
+    </div>
+    <ol class="m-out__steps">
+      <li class="rv"><span class="m-out__n">Шаг 1</span><h3>Строим или реконструируем</h3><p>Технология, проект, оборудование, монтаж и запуск за нами.</p></li>
+      <li class="rv"><span class="m-out__n">Шаг 2</span><h3>Эксплуатируем 5–15 лет</h3><p>Персонал наш. Оплата: постоянная часть за строительство и обслуживание плюс переменная по факту очищенных стоков.</p></li>
+      <li class="rv"><span class="m-out__n">Шаг 3</span><h3>Объект переходит к вам</h3><p>В договоре можно прописать, что через 5 или 10 лет сооружения становятся вашими. Дальше обслуживаем мы или вы сами.</p></li>
     </ol>
   </div>
+  <p class="m-out__note rv">Ещё по стокам: технологические решения для строительства и реконструкции очистных сооружений, отбор проб и анализы сточных вод.</p>
+</div></section>
 
-  <div class="cstrip rv">
-    <div class="cs__l">
-      <p class="cs__lbl">Контакты</p>
-      <p class="cs__lead">Узнайте о необходимых вам услугах в офисе Эко-Энерго</p>
-      <p class="cs__meta">пн–пт 8:30–17:00, обед 13:00–13:30 / Брест, ул. Коммерческая, 28</p>
+<section class="m m--cream m-let" id="letters"><div class="wrap">
+  <div class="m-let__grid">
+    <div class="m-let__side rv">
+      <p class="m-lbl">Отзывы</p>
+      <h2 class="m-h2">Благодарственные письма заказчиков</h2>
+      <p class="m-let__p">Письма от предприятий, для которых мы строили и запускали объекты. Оригиналы откроются по клику.</p>
+      <dl class="m-let__certs">
+        <div><dt>Аттестат Минстройархитектуры РБ</dt><dd>строительно-монтажные и специальные работы: сети и системы отопления, вентиляции, кондиционирования, сантехработы</dd></div>
+        <div><dt>СТБ ISO 9001</dt><dd>выдан в 2016, подтверждён в 2019</dd></div>
+        <div><dt>Обучение у производителей</dt><dd>специалисты прошли обучение у европейских производителей оборудования</dd></div>
+      </dl>
+    </div>
+    <div class="m-let__strip rv" tabindex="0" aria-label="Письма и сертификаты, прокрутка вбок">
+      <a href="img/otz-dobrush.jpg" target="_blank"><img src="img/otz-dobrush.jpg" alt="Письмо Добрушской бумажной фабрики" loading="lazy"></a>
+      <a href="img/otz-saria.jpg" target="_blank"><img src="img/otz-saria.jpg" alt="Письмо УП «Сария»" loading="lazy"></a>
+      <a href="img/otz1.jpg" target="_blank"><img src="img/otz1.jpg" alt="Благодарственное письмо 1" loading="lazy"></a>
+      <a href="img/otz2.jpg" target="_blank"><img src="img/otz2.jpg" alt="Благодарственное письмо 2" loading="lazy"></a>
+      <a href="img/otz3.jpg" target="_blank"><img src="img/otz3.jpg" alt="Благодарственное письмо 3" loading="lazy"></a>
+      <a href="img/otz4.jpg" target="_blank"><img src="img/otz4.jpg" alt="Благодарственное письмо 4" loading="lazy"></a>
+      <a href="img/otz5.jpg" target="_blank"><img src="img/otz5.jpg" alt="Благодарственное письмо 5" loading="lazy"></a>
+      <a href="img/otz6.jpg" target="_blank"><img src="img/otz6.jpg" alt="Благодарственное письмо 6" loading="lazy"></a>
+      <a href="img/cert-perekr.jpg" target="_blank"><img src="img/cert-perekr.jpg" alt="Сертификат продукции собственного производства БелТПП" loading="lazy"></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="m m--white m-flow" id="lead"><div class="wrap">
+  <header class="m-head m-head--split rv">
+    <div><p class="m-lbl">Как начинаем работу</p><h2 class="m-h2">От задачи до запуска в&nbsp;пять шагов</h2></div>
+    <p class="m-head__p">Своё проектное подразделение, оборудование для первичного анализа сточных вод и собственное производство перекрытий в Бресте.</p>
+  </header>
+  <ol class="m-fl">
+    <li class="rv">
+      <span class="m-fl__n">01</span>
+      <h3>Присылаете задачу</h3>
+      <p>Состав стоков, расход, требования к сбросу или ТЗ на вентиляцию.</p>
+      <p class="m-fl__params">ХПК / БПК5 / взвешенные вещества / азот общий / фосфор</p>
+    </li>
+    <li class="rv">
+      <span class="m-fl__n">02</span>
+      <h3>Отбираем пробы и анализируем</h3>
+      <p>Отбор проб и первичный анализ сточных вод на своём оборудовании.</p>
+      <figure><img src="img/dobrush-clar.jpg" alt="Отстойник ЛОС Добрушской бумажной фабрики" loading="lazy"><figcaption>Добрушская бумажная фабрика</figcaption></figure>
+    </li>
+    <li class="rv">
+      <span class="m-fl__n">03</span>
+      <h3>Подбираем технологию и делаем проект</h3>
+      <p>Своё проектное подразделение.</p>
+      <figure><img src="img/dobrush-aerial.jpg" alt="ЛОС Добрушской бумажной фабрики сверху" loading="lazy"><figcaption>ЛОС 15 500 м³/сут, Добруш</figcaption></figure>
+    </li>
+    <li class="rv">
+      <span class="m-fl__n">04</span>
+      <h3>Поставляем, монтируем, запускаем</h3>
+      <p>Подбор, поставка, монтаж и пуско-наладка оборудования.</p>
+      <figure><img src="img/sariya-volga.jpg" alt="Монтаж перекрытия краном, САРИЯ Волга" loading="lazy"><figcaption>САРИЯ Волга, подъём 14 т</figcaption></figure>
+    </li>
+    <li class="rv">
+      <span class="m-fl__n">05</span>
+      <h3>Обслуживаем или эксплуатируем</h3>
+      <p>Поставка расходных материалов и химических средств или аутсорсинг очистки.</p>
+      <figure><img src="img/pruzh-blowers.jpg" alt="Оборудование ЛОС Пружанского молочного комбината" loading="lazy"><figcaption>ЛОС Пружанского молочного комбината</figcaption></figure>
+    </li>
+  </ol>
+</div></section>
+
+<section class="m m--mint m-cs"><div class="wrap">
+  <div class="m-cs__grid rv">
+    <div class="m-cs__l">
+      <p class="m-lbl">Контакты</p>
+      <p class="m-cs__lead">Узнайте о необходимых вам услугах в&nbsp;офисе Эко-Энерго</p>
+      <p class="m-cs__meta">пн–пт 8:30–17:00, обед 13:00–13:30 / Брест, ул. Коммерческая, 28</p>
       <a class="btn" href="mailto:eko-energo@yandex.by?subject=%D0%9E%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82">Обсудить проект<span class="disc"><svg viewBox="0 0 4.5 8" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M.6.6 4 4 .6 7.4"/></svg></span></a>
     </div>
-    <div class="cs__r">
-      <a class="cs__ph" href="tel:+375162435064"><small>ПТО</small>+375 16 243-50-64</a>
-      <a class="cs__ph" href="tel:+375162435067"><small>Ведущий инженер, руководитель проекта</small>+375 16 243-50-67</a>
-      <a class="cs__ph" href="viber://chat?number=%2B375296746884"><small>Viber</small>+375 29 674-68-84</a>
-      <a class="cs__ph cs__mail" href="mailto:eko-energo@yandex.by"><small>Почта</small>eko-energo@yandex.by</a>
+    <div class="m-cs__r">
+      <a href="tel:+375162435064"><small>ПТО</small>+375 16 243-50-64</a>
+      <a href="tel:+375162435067"><small>Ведущий инженер, руководитель проекта</small>+375 16 243-50-67</a>
+      <a href="viber://chat?number=%2B375296746884"><small>Viber</small>+375 29 674-68-84</a>
+      <a class="m-cs__mail" href="mailto:eko-energo@yandex.by"><small>Почта</small>eko-energo@yandex.by</a>
     </div>
   </div>
 </div></section>
@@ -763,6 +1000,16 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
   if(!('IntersectionObserver' in window)){document.documentElement.classList.add('no-io');return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
   els.forEach(function(el){io.observe(el);});
+})();
+/* услуги: переключатель */
+(function(){
+  document.querySelectorAll('[data-tabs]').forEach(function(box){
+    var items=box.querySelectorAll('.m-svc__i');
+    function on(it){items.forEach(function(x){var o=x===it;x.classList.toggle('is-on',o);x.querySelector('.m-svc__t').setAttribute('aria-expanded',o);});}
+    items.forEach(function(it){var t=it.querySelector('.m-svc__t');
+      t.addEventListener('click',function(){on(it);});
+      t.addEventListener('mouseenter',function(){if(matchMedia('(min-width:1101px) and (hover:hover)').matches)on(it);});});
+  });
 })();
 </script>
 </body>
