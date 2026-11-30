@@ -330,9 +330,12 @@ footer p{margin:0}
 .cs__ph:hover{color:#136424}
 .cs__mail{font-size:clamp(22px,1.8vw,28px)}
 /* ====== Подвал в манере cofactr ====== */
-.ft{background:#183028;color:#C9D3CE;padding:clamp(48px,5vw,72px) 0 28px;font-size:16px}
+.ft{background:#183028;color:#C9D3CE;padding:clamp(48px,5vw,80px) 0 clamp(44px,4.5vw,72px);font-size:16px}
 .ft__lbl{margin:0 0 16px;font-size:14px;font-weight:500;letter-spacing:.01em;color:#6CC59B}
-.ft__top{display:grid;grid-template-columns:1fr 1.2fr 2.2fr 1.6fr;gap:40px;align-items:start}
+.ft__top{display:grid;grid-template-columns:1.25fr .85fr 1fr 1.4fr;gap:48px;align-items:start}
+.ft__brand{display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.ft__legal{margin:0;max-width:30ch;font-size:14.5px;line-height:1.5;color:#C9D3CE}
+.ft__col span.ft__hours{margin-top:10px;color:#C9D3CE;font-size:15px}
 .ft__col a,.ft__col span{display:block}
 .ft__col a{color:#E3EAE6;font-size:16.5px;line-height:1.45;padding:2px 0;font-weight:300}
 .ft__col span{font-size:14px;color:#AFC0B6;margin:0 0 8px}
@@ -340,26 +343,13 @@ footer p{margin:0}
 .ft__dirs a{display:block;font-weight:300;font-size:clamp(22px,1.75vw,28px);line-height:1.22;letter-spacing:-.025em;color:#8FA79A}
 .ft__dirs a.on,.ft__dirs a:hover{color:#FAFAFA}
 .ft__note{margin:18px 0 0;font-size:15px;color:#C9D3CE}
-.ft__tile{margin:0;position:relative;border-radius:0;overflow:hidden;aspect-ratio:4/3;background:#0E1C18}
-.ft__tile img{width:100%;height:100%;object-fit:cover;opacity:.92}
-.ft__tile figcaption{position:absolute;left:16px;right:16px;bottom:14px;font-size:14px;line-height:1.35;color:#D6F1DB}
-.ft__tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,28,24,0) 45%,rgba(14,28,24,.85) 100%)}
-.ft__tile figcaption{z-index:1}
-.ft__cta{margin-top:clamp(40px,5vw,72px)}
-.ft__statement{margin:0 0 28px;max-width:34ch;font-weight:300;font-size:clamp(30px,3vw,46px);line-height:1.1;letter-spacing:-.04em;color:#D6F1DB}
-.ft__bottom{margin-top:clamp(48px,5vw,80px);display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:24px;font-size:14px}
-.ft__legal{color:#C9D3CE}
-.ft__word{font-weight:600;font-size:clamp(44px,5.4vw,88px);line-height:.9;letter-spacing:-.05em;color:#21A63D}
-.ft__mark{justify-self:end;display:flex;align-items:center;gap:14px;color:#6CC59B}
-.ft__plate{display:inline-flex;background:#F3F1EA;border-radius:10px;padding:6px 10px}
-.ft__plate img{height:30px;width:auto}
+.ft__plate{display:inline-flex;background:#F3F1EA;border-radius:14px;padding:10px 14px}
+.ft__plate img{height:46px;width:auto}
 @media (max-width:1100px){
   .fl{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:44px}
   .fl::before,.fl::after,.st::before{display:none}
   .cstrip{grid-template-columns:1fr}
-  .ft__top{grid-template-columns:1fr 1fr}
-  .ft__dirs{grid-column:1/-1}
-  .ft__tile{grid-column:1/-1;aspect-ratio:16/7}
+  .ft__top{grid-template-columns:1fr 1fr;row-gap:40px}
 }
 @media (max-width:760px){
   .fl__ends{display:none}
@@ -373,10 +363,6 @@ footer p{margin:0}
   .cs__ph{font-size:28px;white-space:normal}
   .cs__mail{font-size:24px;word-break:break-all}
   .ft__top{grid-template-columns:1fr;gap:32px}
-  .ft__tile{aspect-ratio:4/3}
-  .ft__bottom{grid-template-columns:1fr;justify-items:start}
-  .ft__mark{justify-self:start}
-  .ft__word{order:-1}
 }
 
 /* reveal */
@@ -716,15 +702,10 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
 
 <footer id="contacts" class="ft"><div class="wrap">
   <div class="ft__top">
+    <div class="ft__brand"><span class="ft__plate"><img src="img/logo-eko.png" alt="Эко-Энерго" width="172" height="52"></span><a class="btn" href="tel:+375162435064">Позвонить в ПТО<span class="disc"><svg viewBox="0 0 4.5 8" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M.6.6 4 4 .6 7.4"/></svg></span></a><p class="ft__legal">© 2004–2026 ИООО «Эко-Энерго» / 224028, Брест, ул. Коммерческая, 28</p></div>
     <nav class="ft__col" aria-label="Разделы"><p class="ft__lbl">Разделы</p><a href="#services">Услуги</a><a href="#objects">Проекты</a><a href="#covers">Перекрытия</a><a href="#letters">Отзывы</a><a href="#lead">Как начинаем работу</a></nav>
-    <div class="ft__col"><p class="ft__lbl">Офис</p><a href="tel:+375162434999">+375 16 243-49-99</a><span>тел./факс, бухгалтерия, отдел кадров</span><a href="viber://chat?number=%2B375296746884">+375 29 674-68-84</a><span>Viber</span><a href="mailto:eko-energo@yandex.by">eko-energo@yandex.by</a></div>
+    <div class="ft__col"><p class="ft__lbl">Офис</p><a href="tel:+375162434999">+375 16 243-49-99</a><span>тел./факс, бухгалтерия, отдел кадров</span><a href="viber://chat?number=%2B375296746884">+375 29 674-68-84</a><span>Viber</span><a href="mailto:eko-energo@yandex.by">eko-energo@yandex.by</a><span class="ft__hours">пн–пт 8:30–17:00</span></div>
     <div class="ft__dirs"><p class="ft__lbl">Направления</p><a href="#services" class="on">Очистка промышленных и коммунальных стоков</a><a href="#covers">Перекрытия из композитных материалов</a><a href="#services">Промышленная вентиляция и кондиционирование</a><p class="ft__note">ИООО «Эко-Энерго», работаем с 2004 года</p></div>
-    <figure class="ft__tile"><img src="img/dobrush-tanks.jpg" alt="Резервуары ЛОС Добрушской бумажной фабрики" loading="lazy"><figcaption>ЛОС Добрушской бумажной фабрики «Герой труда», 15 500 м³/сут</figcaption></figure>
-  </div>
-  <div class="ft__bottom">
-    <span class="ft__legal">© 2004–2026 ИООО «Эко-Энерго» / 224028, Брест, ул. Коммерческая, 28</span>
-    <span class="ft__word" aria-hidden="true">Эко-Энерго</span>
-    <span class="ft__mark"><span class="ft__plate"><img src="img/logo-eko.png" alt="Эко-Энерго" width="120" height="36"></span>пн–пт 8:30–17:00</span>
   </div>
 </div></footer>
 
