@@ -350,6 +350,57 @@ footer p{margin:0}
   .btn{height:50px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+
+/* ====== вариант цвета: общие правки читаемости ====== */
+:root{--c-mute:#3D4B44;--orange-deep:#9A3D12;--c-line:rgba(18,32,26,.18)}
+.sh p{font-size:18px}
+.facts span{font-size:16px}
+.drow ul{font-size:16.5px}.drow .ex p{font-size:16px}.drow .n{font-size:15px}
+.lnk{font-size:16px}
+.pass .dir{font-size:14.5px;font-weight:500}
+.pass dd{font-size:15.5px}.pass.big p{font-size:16.5px}
+.allobj span{font-size:16px}
+.spec span{font-size:15.5px}.cap{font-size:14.5px}
+.steps p{font-size:16.5px}.steps b{font-size:15px}.note{font-size:16px}
+.certs div{font-size:16px}
+.olist b{font-size:18px}.olist span{font-size:16px}
+.direct small{font-size:14px}
+form>p{font-size:16px}
+label{font-size:14.5px;font-weight:500}
+.file{font-size:15.5px}.agree{font-size:14.5px}
+footer{font-size:16px}footer small{font-size:14px}.legal{font-size:14px}
+.swipe{font-size:14.5px}
+/* темы */
+body .th-light{--ink:#12201A;--ink-2:#12201A;--mute:#3D4B44;--line:rgba(18,32,26,.16);--green:#136424;--green-h:#0F521D;--panel:#FFFFFF;--bg-2:#FFFFFF;background:#FFFFFF;color:#12201A}
+body .th-light.bg-cream{--panel:#FFFFFF;--bg-2:#F3F1EA;background:#F3F1EA}
+body .th-light.bg-white{--panel:#F7F6F1;--bg-2:#FFFFFF;background:#FFFFFF}
+body footer.th-light{background:#E7E4DA;border-top:1px solid rgba(18,32,26,.12)}
+body .s--light.bg-white{background:#FFFFFF}
+.th-light .kick,.th-light .pass .dir,.th-light .steps b{color:#9A3D12}
+.th-light .facts .f:first-child b,.th-light.facts .f:first-child b{color:#9A3D12}
+.th-light .pass.big dt{color:#136424}
+.th-light .pass{border-color:rgba(18,32,26,.14);box-shadow:0 1px 2px rgba(18,32,26,.05)}
+.th-light .steps>div::before{border-color:#9A3D12}
+.th-light form{background:#FFFFFF;border:1px solid rgba(18,32,26,.18);box-shadow:0 20px 40px -28px rgba(18,32,26,.35)}
+.th-light input,.th-light select,.th-light textarea{background:#FFFFFF;border:1px solid #8A988F;color:#12201A}
+.th-light input::placeholder,.th-light textarea::placeholder{color:#5D6B62;opacity:1}
+.th-light input:focus,.th-light select:focus,.th-light textarea:focus{border-color:#17782C;box-shadow:0 0 0 3px rgba(33,166,61,.18)}
+.th-light .file{border:1.5px dashed #17782C;color:#12201A;background:#F7F6F1}
+.th-light .agree input{accent-color:#17782C}
+body .th-green{--bg:#123A2A;--bg-2:#123A2A;--panel:#1A4A36;--line:rgba(240,246,241,.2);--ink:#F6F8F4;--ink-2:#F6F8F4;--mute:#D3DED6;--green:#7EDB93;--green-h:#9BE6AC;background:#123A2A;color:#F6F8F4}
+body footer.th-green{--bg-2:#0C2A1E;background:#0C2A1E;color:#D3DED6}
+footer.th-green h4{color:#F5A070}
+footer.th-green a:hover{color:#7EDB93}
+footer.th-green .legal{border-top-color:rgba(240,246,241,.2)}
+.th-green .kick,.th-green .steps b,.th-green .facts .f:first-child b,.th-green.facts .f:first-child b{color:#F5A070}
+.th-green .pass .dir{color:#F7B08A}
+.th-green .pass.big dt{color:#7EDB93}
+.th-green .steps>div::before{border-color:#F5A070}
+.th-green input,.th-green select,.th-green textarea{background:rgba(255,255,255,.08);border:1px solid rgba(240,246,241,.42);color:#F6F8F4}
+.th-green input::placeholder,.th-green textarea::placeholder{color:#B5C4BA;opacity:1}
+.th-green input:focus,.th-green select:focus,.th-green textarea:focus{border-color:#7EDB93;box-shadow:0 0 0 3px rgba(126,219,147,.2)}
+.th-green .file{border:1.5px dashed rgba(126,219,147,.7);color:#F6F8F4}
+.th-green .agree input{accent-color:#7EDB93}
 </style>
 <script>
 (function(h){try{if('animate' in h&&!matchMedia('(prefers-reduced-motion: reduce)').matches){h.classList.add('rv-pre');
@@ -409,14 +460,14 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
   </a>
 </main>
 
-<div class="facts" id="about"><div class="wrap">
+<div class="th-light bg-cream facts" id="about"><div class="wrap">
   <div class="f rv"><b>2004</b><span>год регистрации ИООО «Эко-Энерго»</span></div>
   <div class="f rv"><b>Аттестат</b><span>Минстройархитектуры РБ на СМР и спецработы</span></div>
   <div class="f rv"><b>ISO 9001</b><span>сертификат с 2016, подтверждён в 2019</span></div>
   <div class="f rv"><b>Брест</b><span>своё производство перекрытий с 2019, сертификат БелТПП</span></div>
 </div></div>
 
-<section class="s s--light" id="services"><div class="wrap">
+<section class="bg-white s s--light" id="services"><div class="wrap">
   <div class="sh rv"><div><p class="kick">Услуги</p><h2>Три направления, одна команда от проекта до запуска</h2></div><p>Проектируем, подбираем технологию под состав стоков, поставляем оборудование, монтируем и запускаем. Если нужно, остаёмся на объекте и эксплуатируем его сами.</p></div>
   <div class="dtable">
     <div class="drow rv">
@@ -440,7 +491,7 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
   </div>
 </div></section>
 
-<section class="s s--dark" id="objects"><div class="wrap">
+<section class="th-light bg-cream s s--dark" id="objects"><div class="wrap">
   <div class="sh rv"><div><p class="kick">Проекты</p><h2>Объекты, которые уже работают</h2></div><p>Молочные комбинаты, переработка сырья, бумажная фабрика, рыбный завод, бизнес-центр. По каждому объекту есть страница с фото и описанием работ.</p></div>
   <article class="pass big rv">
       <div class="media"><img src="img/dobrush.jpg" alt="Локальные очистные сооружения Добрушской бумажной фабрики" loading="lazy"></div>
@@ -483,7 +534,7 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
   <div class="allobj rv"><a class="btn" href="#">Все 8 объектов<span class="disc"><svg viewBox="0 0 4.5 8" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M.6.6 4 4 .6 7.4"/></svg></span></a><span>Ещё: УП «Сария» (ОС 240 м³/сут), Кобринский маслосырзавод (13 ПВУ с рекуперацией), БЦ «Брест-Деловой»</span></div>
 </div></section>
 
-<section class="s s--light covers" id="covers"><div class="wrap">
+<section class="bg-white s s--light covers" id="covers"><div class="wrap">
   <div class="rv">
     <p class="kick">Своё производство / Брест</p>
     <h2>Перекрытия из стеклопластика, которые закрывают запах над отстойником</h2>
@@ -501,7 +552,7 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
   </div>
 </div></section>
 
-<section class="s s--deep"><div class="wrap">
+<section class="th-light bg-cream s s--deep"><div class="wrap">
   <div class="sh rv"><div><p class="kick">Аутсорсинг очистки</p><h2>Можно не строить очистные самим, а отдать их нам</h2></div><p>Мы строим или реконструируем сооружения, сами их эксплуатируем и отвечаем за качество стоков на выходе. Вы платите за очищенный объём.</p></div>
   <div class="steps">
     <div class="rv"><b>Шаг 1</b><h3>Строим или реконструируем</h3><p>Технология, проект, оборудование, монтаж и запуск за нами.</p></div>
@@ -511,7 +562,7 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
   <p class="note rv">Ещё по стокам: разработка технологических решений для реконструкции и отбор проб с анализами в нашей лаборатории.</p>
 </div></section>
 
-<section class="s s--light" id="letters"><div class="wrap">
+<section class="bg-white s s--light" id="letters"><div class="wrap">
   <div class="sh rv"><div><p class="kick">Отзывы</p><h2>Благодарственные письма заказчиков</h2></div><p>Письма от предприятий, для которых мы строили и запускали объекты. Оригиналы откроются по клику.</p></div>
   <div class="lrow rv">
     <a href="img/otz1.jpg" target="_blank"><img src="img/otz1.jpg" alt="Благодарственное письмо 1" loading="lazy"></a>
@@ -531,7 +582,7 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
   </div>
 </div></section>
 
-<section class="s s--dark lead" id="lead"><div class="wrap">
+<section class="th-light bg-cream s s--dark lead" id="lead"><div class="wrap">
   <div class="rv">
     <p class="kick">Как начинаем работу</p>
     <h2>От задачи до запуска в пять шагов</h2>
@@ -560,7 +611,7 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
   </form>
 </div></section>
 
-<footer id="contacts"><div class="wrap">
+<footer class="th-green" id="contacts"><div class="wrap">
   <div class="cols">
     <div><div class="flogo"><img src="img/logo-eko.png" alt="Эко-Энерго: вентиляция, очистные" width="172" height="52"></div><p>ИООО «Эко-Энерго»<br>224028, Брест, ул. Коммерческая, 28<br>пн–пт 8:30–17:00, обед 13:00–13:30</p></div>
     <div><h4>Инженеры</h4><a href="tel:+375162435064">+375 16 243-50-64</a><small>ПТО</small><a href="tel:+375162435067">+375 16 243-50-67</a><small>ведущий инженер, руководитель проекта</small></div>
