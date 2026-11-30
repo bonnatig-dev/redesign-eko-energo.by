@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/hero-poster.jpg">
+<link rel="preload" as="image" href="assets/hero-ochistnye-poster.jpg">
 <style>
 /* ====== Токены из site-v2 ====== */
 :root{
@@ -43,10 +43,10 @@ img{display:block;max-width:100%}
 
 /* ====== HERO: первый экран site-v2 ====== */
 .stage{position:relative;width:100%;height:100vh;height:100dvh;min-height:560px;overflow:hidden;isolation:isolate}
-.scene{position:absolute;inset:0;z-index:-1;background:#07110B url(assets/hero-poster.jpg) 50% 40%/cover no-repeat}
+.scene{position:absolute;inset:0;z-index:-1;background:#07110B url(assets/hero-ochistnye-poster.jpg) 50% 40%/cover no-repeat}
 .scene video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block;pointer-events:none}
 .shade{position:absolute;inset:0;pointer-events:none}
-.shade--x{background:linear-gradient(90deg,rgba(var(--shade),.683) 0%,rgba(var(--shade),.595) 20%,rgba(var(--shade),.458) 40%,rgba(var(--shade),.221) 60%,rgba(var(--shade),.039) 80%,rgba(var(--shade),.054) 100%)}
+.shade--x{background:linear-gradient(90deg,rgba(var(--shade),.80) 0%,rgba(var(--shade),.70) 22%,rgba(var(--shade),.52) 42%,rgba(var(--shade),.24) 62%,rgba(var(--shade),.06) 82%,rgba(var(--shade),.06) 100%)}
 .shade--y{background:linear-gradient(180deg,rgba(var(--shade),.060) 0%,rgba(var(--shade),.023) 20%,rgba(var(--shade),.152) 40%,rgba(var(--shade),.300) 60%,rgba(var(--shade),.394) 80%,rgba(var(--shade),.632) 100%)}
 .shade--corner{background:radial-gradient(ellipse 93.8% 41.3% at 0% 100%,rgba(var(--shade),1) 0%,rgba(var(--shade),0) 100%)}
 
@@ -93,7 +93,7 @@ img{display:block;max-width:100%}
 
 @media (max-width:649.98px),(max-height:500px){
   :root{--u:clamp(0.94px,calc(100vw / 390),1.2px);--gutter:clamp(18px,5.6vw,32px)}
-  .scene video{object-position:63% 50%}
+  .scene video{object-position:60% 50%}
   .shade--x{background:linear-gradient(90deg,rgba(var(--shade),.35) 0%,rgba(var(--shade),.1) 100%)}
   .shade--y{background:linear-gradient(180deg,rgba(var(--shade),.45) 0%,rgba(var(--shade),.05) 22%,rgba(var(--shade),.25) 45%,rgba(var(--shade),.78) 70%,rgba(var(--shade),.94) 100%)}
   .shade--corner{background:none}
@@ -132,6 +132,32 @@ img{display:block;max-width:100%}
 }
 @media (min-width:650px) and (max-width:1100px) and (min-height:501px){:root{--u:0.94px}}
 
+
+/* ====== Крупный первый экран на ПК (≥1280) ====== */
+@media (min-width:1280px) and (min-height:640px){
+  .mark{top:24px;height:72px;padding:0 26px}
+  .mark img{height:56px}
+  .nav{top:30px;height:60px;right:calc(var(--edge) + 72px);gap:30px;padding:0 6px 0 34px}
+  .nav__links{gap:30px}
+  .nav__link{height:60px;font-size:16.5px}
+  .nav__chevron{width:12px;height:7px;margin-left:7px}
+  .nav__partner{height:48px;padding:0 52px 0 24px;font-size:16.5px}
+  .nav__partner .disc{right:9px;top:9px;width:30px;height:30px}
+  .nav__partner .disc svg{width:5px;height:9px}
+  .call{top:30px;width:60px;height:60px}
+  .hero{bottom:clamp(48px,7vh,88px)}
+  .hero__brand{margin:0 0 18px;font-size:clamp(26px,1.75vw,34px);line-height:1.1}
+  .hero__title{margin-left:-.04em;font-size:clamp(64px,5vw,104px);line-height:1.02;letter-spacing:-.048em}
+  .hero__lede{margin-top:clamp(24px,1.8vw,34px);font-size:clamp(19px,1.15vw,22px);line-height:1.45}
+  .hero__actions{margin-top:clamp(32px,2.6vw,48px);height:auto;gap:34px}
+  .cta{height:58px;padding:0 64px 0 30px;font-size:17px}
+  .cta .disc{right:10px;top:10px;width:38px;height:38px}
+  .cta .disc svg{width:6px;height:11px}
+  .textlink{margin-left:0;font-size:17px}
+  .cue{font-size:16px;bottom:calc(clamp(48px,7vh,88px) + 20px)}
+  .cue svg{margin-left:18px;width:14px;height:8px}
+  .vtag{font-size:13px;bottom:calc(clamp(48px,7vh,88px) + 60px)}
+}
 /* entrance */
 .hero__title .rv-in{display:inline-block}
 .rv-pre :is(.mark,.nav,.call,.menu,.hero__brand,.hero__title,.hero__lede,.hero__actions,.cue,.vtag){opacity:0}
@@ -334,7 +360,7 @@ window.__rvFailsafe=setTimeout(function(){h.classList.remove('rv-pre','rv-run');
 
 <main class="stage">
   <div class="scene" aria-hidden="true">
-    <video src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+    <video src="assets/hero-ochistnye.mp4" poster="assets/hero-ochistnye-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
     <div class="shade shade--x"></div><div class="shade shade--y"></div><div class="shade shade--corner"></div>
   </div>
 
